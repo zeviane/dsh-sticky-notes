@@ -1,0 +1,58 @@
+{
+  "name": "dsh-sticky-notes",
+  "version": "1.0.0",
+  "description": "A sticky-note wall in the DeepSeek Harness sidebar for capturing ideas as they come.",
+  "icon": "icon.svg",
+  "type": "module",
+  "license": "MIT",
+  "author": "zeviane",
+  "homepage": "https://github.com/zeviane/dsh-sticky-notes#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zeviane/dsh-sticky-notes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zeviane/dsh-sticky-notes/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "sticky-notes",
+    "notes",
+    "ui"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "PUBLISHING.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
