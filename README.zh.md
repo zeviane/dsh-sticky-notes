@@ -17,7 +17,7 @@
 
 ## 安装
 
-需要 DeepSeek Harness `0.2.2-rc.1` 或同一 `0.2.x` 系列中的更高版本；当前在 `0.2.2-rc.1` 上测试通过。
+需要 DeepSeek Harness `0.2.2-rc.1` 或更高版本（`0.2.x` 或 `0.4.x` 系列）；已在 `0.2.2-rc.1` 与 `0.4.0-rc.2` 上测试通过。
 
 在 DSH 插件管理器中以如下安装标识添加此仓库：
 
@@ -61,7 +61,7 @@ dsh plugin --profile <profile> add github:zeviane/dsh-sticky-notes
 
 ## 兼容性
 
-- DeepSeek Harness `>=0.2.2-rc.1 <0.3.0`
+- DeepSeek Harness `>=0.2.2-rc.1 <0.3.0 || >=0.4.0-rc.2 <0.5.0`
 - Host 侧使用基础组合提供的 `storageDomain`、`webServer` 和可选的 `tools` 服务。
 - 浏览器侧注册到 `sidebar.panellist` 和 `main`，只使用 Harness 外壳提供的 `react` 模块。
 

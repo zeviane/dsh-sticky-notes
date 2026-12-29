@@ -17,7 +17,7 @@ Notes are owned by the Host and stored through DeepSeek Harness's storage-domain
 
 ## Install
 
-Requires DeepSeek Harness `0.2.2-rc.1` or a later `0.2.x` release. The plugin was tested with `0.2.2-rc.1`.
+Requires DeepSeek Harness `0.2.2-rc.1` or later (`0.2.x` or `0.4.x`). Tested with `0.2.2-rc.1` and `0.4.0-rc.2`.
 
 Install this repository as a bundle. In the DSH Plugin Manager use the install spec
 
@@ -61,7 +61,7 @@ The exact path follows the profile's storage-domain configuration. The file is p
 
 ## Compatibility
 
-- DeepSeek Harness `>=0.2.2-rc.1 <0.3.0`
+- DeepSeek Harness `>=0.2.2-rc.1 <0.3.0 || >=0.4.0-rc.2 <0.5.0`
 - The Host uses the `storageDomain`, `webServer`, and optional `tools` services provided by the base composition.
 - The browser half registers into `sidebar.panellist` and `main`, and uses only the `react` module supplied by the Harness shell.
 

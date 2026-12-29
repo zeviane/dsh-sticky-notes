@@ -1,6 +1,6 @@
 {
   "name": "dsh-sticky-notes",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "A sticky-note wall in the DeepSeek Harness sidebar for capturing ideas as they come.",
   "icon": "icon.svg",
   "type": "module",
@@ -23,7 +23,7 @@
     "ui"
   ],
   "engines": {
-    "dsh": ">=0.2.2-rc.1 <0.3.0"
+    "dsh": ">=0.2.2-rc.1 <0.3.0 || >=0.4.0-rc.2 <0.5.0"
   },
   "exports": {
     ".": "./index.js",
